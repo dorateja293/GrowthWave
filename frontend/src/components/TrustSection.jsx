@@ -1,15 +1,13 @@
 import React from 'react';
-import { GraduationCap, Building2, Rocket, BookOpen } from 'lucide-react';
+import * as Icons from 'lucide-react';
 import { mockData } from '../data/mock';
 
 const TrustSection = () => {
   const { trust } = mockData;
 
-  const iconMap = {
-    GraduationCap: GraduationCap,
-    Building2: Building2,
-    Rocket: Rocket,
-    BookOpen: BookOpen
+  const getIcon = (iconName) => {
+    const Icon = Icons[iconName];
+    return Icon || Icons.Star;
   };
 
   return (
@@ -21,7 +19,7 @@ const TrustSection = () => {
         
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
           {trust.logos.map((logo, index) => {
-            const Icon = iconMap[logo.icon];
+            const Icon = getIcon(logo.icon);
             return (
               <div 
                 key={index}
