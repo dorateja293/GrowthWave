@@ -24,7 +24,7 @@ const CTASection = () => {
             </h2>
             
             <p className="text-lg text-[rgb(161,161,170)] mb-8 max-w-2xl mx-auto">
-              Free consultation • No obligation
+              No long-term commitment • Free consultation
             </p>
 
             <button 

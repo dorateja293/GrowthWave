@@ -84,7 +84,7 @@ export const mockData = {
     {
       number: "04",
       title: "Deliver",
-      description: "Testing, launch, and support"
+      description: "Testing, launch, and post-launch support"
     }
   ],
 
@@ -117,8 +117,8 @@ export const mockData = {
   whyChooseUs: [
     "Direct communication with the developer",
     "Clean and professional designs",
+    "Fast turnaround time",
     "Affordable pricing",
-    "Fast turnaround",
     "Long-term support"
   ],
 
@@ -173,6 +173,11 @@ export const mockData = {
       id: 5,
       question: "How do we get started?",
       answer: "Simply click 'Get Started' or contact us via WhatsApp or email. We'll schedule a free consultation to discuss your requirements and provide a proposal."
+    },
+    {
+      id: 6,
+      question: "Do you provide domain and hosting support?",
+      answer: "Yes, we assist with domain, hosting, and deployment guidance if required."
     }
   ],
 

@@ -15,6 +15,9 @@ const TestimonialsSection = () => {
           <p className="text-lg text-[rgb(161,161,170)] max-w-2xl mx-auto">
             Real feedback from real clients
           </p>
+          <p className="text-sm text-[rgb(161,161,170)] mt-2">
+            Sample testimonials shown for demonstration purposes.
+          </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">

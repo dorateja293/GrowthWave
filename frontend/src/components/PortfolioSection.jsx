@@ -48,8 +48,8 @@ const PortfolioSection = () => {
                 <h3 className="text-xl font-bold text-white mb-4">
                   {project.title}
                 </h3>
-                <button className="inline-flex items-center gap-2 text-[rgb(161,161,170)] hover:text-[rgb(218,255,1)] transition-colors duration-200 font-medium group">
-                  View Project
+                <button className="w-full inline-flex items-center justify-center gap-2 bg-[rgb(26,28,30)] border-2 border-[rgb(63,63,63)] text-white hover:text-[rgb(218,255,1)] hover:border-[rgb(218,255,1)] transition-all duration-200 font-medium py-3 px-4 rounded-xl group">
+                  Preview Website
                   <ArrowRight className="group-hover:translate-x-1 transition-transform duration-200" size={18} />
                 </button>
               </div>
