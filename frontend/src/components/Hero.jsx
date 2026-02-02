@@ -29,7 +29,7 @@ const Hero = () => {
             </h1>
             
             <p className="text-lg md:text-xl text-[rgb(161,161,170)] max-w-xl leading-relaxed">
-              {hero.subtext}
+              GrowthWave provides all-in-one digital solutions for branding, marketing, design, and web development, helping education institutions and businesses build a strong and professional online presence.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -49,6 +49,10 @@ const Hero = () => {
                 View Work
               </button>
             </div>
+
+            <p className="text-sm text-[rgb(161,161,170)] pt-4">
+              Trusted by education institutions and growing businesses
+            </p>
           </div>
 
           {/* Right Content - Hero Image */}

@@ -27,7 +27,7 @@ const AboutSection = () => {
             </h2>
             
             <p className="text-lg text-[rgb(161,161,170)] leading-relaxed">
-              {about.description}
+              We focus on clarity, usability, performance, and trust to ensure every digital experience not only looks professional but also delivers real results for organizations.
             </p>
 
             <div className="grid grid-cols-2 gap-4 pt-6">

@@ -40,27 +40,27 @@ export const mockData = {
     {
       id: 1,
       title: "Website Design & Development",
-      description: "Custom, modern websites built for performance and conversions"
+      description: "Modern, fast, and conversion-focused websites."
     },
     {
       id: 2,
       title: "Education Institution Websites",
-      description: "Tailored solutions for schools, colleges, and coaching centers"
+      description: "Websites designed for schools, colleges, and coaching centers."
     },
     {
       id: 3,
       title: "Business Websites",
-      description: "Professional online presence for small and medium businesses"
+      description: "Professional websites built to establish trust and generate leads."
     },
     {
       id: 4,
       title: "Website Redesign & Fixes",
-      description: "Refresh and optimize your existing website for better results"
+      description: "Improve outdated or broken websites with modern design and performance."
     },
     {
       id: 5,
       title: "Mobile-Friendly & Responsive Design",
-      description: "Seamless experience across all devices and screen sizes"
+      description: "Optimized for mobile, tablet, and desktop devices."
     }
   ],
 
