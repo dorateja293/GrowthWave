@@ -28,14 +28,16 @@ export function Hero() {
 
             <h1
               id="hero-heading"
-              className="text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl"
+              className="text-2xl font-bold leading-[1.1] text-white sm:text-4xl sm:leading-tight md:text-5xl lg:text-6xl"
             >
-              Professional Websites for{' '}
-              <span className="text-[#B4F000]">Education Institutions</span> &{' '}
-              <span className="text-[#B4F000]">Businesses</span>
+              Professional Websites for
+              <br />
+              <span className="text-[#B4F000]">Education Institutions</span>
+              <br />
+              & <span className="text-[#B4F000]">Growing Businesses</span>
             </h1>
 
-            <p className="max-w-xl text-base leading-relaxed text-[#CFCFCF] sm:text-base md:text-lg">
+            <p className="max-w-xl text-sm leading-relaxed text-[#CFCFCF] sm:text-base md:text-lg">
               Modern, reliable websites that build trust, improve visibility, and drive growth for education institutions and businesses.
             </p>
 

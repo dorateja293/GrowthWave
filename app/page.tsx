@@ -23,9 +23,7 @@ export default function Page() {
       <Stats />
       <Services />
       <Process />
-      <Work />
       <WhyChooseUs />
-      <Testimonials />
       <FAQ />
       <CTA />
       <Footer />

@@ -28,7 +28,7 @@ export const mockData = {
       title: 'Education Website Demo',
       category: 'Education',
       image:
-        'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHx3ZWJzaXRlJTIwZGVzaWdufGVufDB8fHx8MTc3MDAxMzg0NHww&ixlib=rb-4.1.0&q=85',
+        'https://images.unsplash.com/photo-1678690832311-bb6e361989ca?crop=entropy&cs=srgb&=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHx3ZWJzaXRlJTIwZGVzaWdufGVufDB8fHx8MTc3MDAxMzg0NHww&ixlib=rb-4.1.0&q=85',
       tag: 'Demo Project'
     },
     {
